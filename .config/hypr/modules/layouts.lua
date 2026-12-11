@@ -4,7 +4,7 @@ hl.config({
 	},
 	master = {
 		new_status = "slave",
-		orientation = "top",
+		orientation = "left",
 	},
 	scrolling = {
 		fullscreen_on_one_column = true,

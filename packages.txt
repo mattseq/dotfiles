@@ -54,6 +54,7 @@ libreoffice-still
 libva-intel-driver
 linux
 linux-firmware
+linux-headers
 linux-lts
 linux-lts-headers
 man-db
@@ -68,6 +69,7 @@ noctalia
 nodejs
 noto-fonts-emoji
 npm
+ntfysh-bin
 obs-studio
 obsidian
 opencode
@@ -93,11 +95,13 @@ sof-firmware
 spicetify-cli
 spotify
 starship
+stress
 sudo
 system-config-printer
 tailscale
 tcpdump
 termius
+tmux
 ttf-firacode-nerd
 ttf-jetbrains-mono-nerd
 ufw
