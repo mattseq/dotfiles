@@ -1,4 +1,4 @@
-local PROFILE = "bouncy" -- normal, bouncy, slide
+local PROFILE = "slide" -- normal, bouncy, slide
 
 if PROFILE == "normal" then
 	-- NORMAL FROM TEO,

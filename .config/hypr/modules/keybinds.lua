@@ -1,5 +1,5 @@
 local terminal = "kitty"
-local browser = "firefox"
+local browser = "zen-browser"
 local filemanager = "dolphin"
 local code = "code"
 local discord = "vesktop"

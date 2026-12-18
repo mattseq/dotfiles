@@ -47,6 +47,7 @@ hyprpolkitagent
 intel-media-driver
 iw
 kitty
+kwallet-pam
 lazygit
 less
 libpulse
@@ -114,6 +115,7 @@ visual-studio-code-bin
 vulkan-intel
 vulkan-nouveau
 vulkan-radeon
+websocat
 wev
 wget
 wireplumber
